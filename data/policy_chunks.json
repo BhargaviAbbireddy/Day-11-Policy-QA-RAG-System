@@ -1,0 +1,65 @@
+[
+    {
+        "chunk_id": "hr_leave_policy_1",
+        "document_name": "hr_leave_policy.txt",
+        "category": "hr_leave_policy",
+        "chunk_number": 1,
+        "text": "Employee Leave Policy 1. Employees receive 12 casual leave days per year. 2. Employees receive 12 sick leave days per year. 3. Employees must apply for planned leave at least 3 days in advance. 4."
+    },
+    {
+        "chunk_id": "hr_leave_policy_2",
+        "document_name": "hr_leave_policy.txt",
+        "category": "hr_leave_policy",
+        "chunk_number": 2,
+        "text": "leave at least 3 days in advance. 4. Emergency sick leave must be reported to the manager as soon as possible. 5. Unused casual leaves cannot be carried forward to the next year. 6. Maternity"
+    },
+    {
+        "chunk_id": "hr_leave_policy_3",
+        "document_name": "hr_leave_policy.txt",
+        "category": "hr_leave_policy",
+        "chunk_number": 3,
+        "text": "carried forward to the next year. 6. Maternity leave is provided for 26 weeks to eligible employees. 7. Leave approval is handled by the reporting manager."
+    },
+    {
+        "chunk_id": "it_security_policy_1",
+        "document_name": "it_security_policy.txt",
+        "category": "it_security_policy",
+        "chunk_number": 1,
+        "text": "IT Security Policy 1. Employees must use strong passwords with at least 12 characters. 2. Passwords must be changed every 90 days. 3. Multi-factor authentication (MFA) is required for company accounts. 4. Employees must not"
+    },
+    {
+        "chunk_id": "it_security_policy_2",
+        "document_name": "it_security_policy.txt",
+        "category": "it_security_policy",
+        "chunk_number": 2,
+        "text": "required for company accounts. 4. Employees must not share passwords with anyone. 5. Company laptops must be locked when unattended. 6. Suspicious emails must be reported to the IT department. 7. Only authorized employees can"
+    },
+    {
+        "chunk_id": "it_security_policy_3",
+        "document_name": "it_security_policy.txt",
+        "category": "it_security_policy",
+        "chunk_number": 3,
+        "text": "the IT department. 7. Only authorized employees can access confidential company data. 8. Lost or stolen company devices must be reported immediately."
+    },
+    {
+        "chunk_id": "work_from_home_policy_1",
+        "document_name": "work_from_home_policy.txt",
+        "category": "work_from_home_policy",
+        "chunk_number": 1,
+        "text": "Work From Home Policy 1. Employees can work from home up to 2 days per week. 2. Work from home requests must be submitted at least 1 day in advance. 3. Employees must remain available"
+    },
+    {
+        "chunk_id": "work_from_home_policy_2",
+        "document_name": "work_from_home_policy.txt",
+        "category": "work_from_home_policy",
+        "chunk_number": 2,
+        "text": "day in advance. 3. Employees must remain available during official working hours from 9 AM to 6 PM. 4. Employees must attend scheduled online meetings. 5. Company data must be accessed only through approved secure"
+    },
+    {
+        "chunk_id": "work_from_home_policy_3",
+        "document_name": "work_from_home_policy.txt",
+        "category": "work_from_home_policy",
+        "chunk_number": 3,
+        "text": "data must be accessed only through approved secure connections. 6. Employees must maintain daily work updates. 7. Manager approval is required for work from home requests."
+    }
+]

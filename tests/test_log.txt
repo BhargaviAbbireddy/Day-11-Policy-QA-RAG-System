@@ -1,0 +1,41 @@
+
+POLICY Q&A RAG SYSTEM - TEST LOG
+================================
+
+Project: Embeddings, Vector Databases & RAG
+Testing Date: 29 November 2026
+
+Total Questions: 15
+Answerable Questions: 12
+Unanswerable Questions: 3
+
+Test Results:
+--------------
+Test 1: PASS
+Test 2: PASS
+Test 3: PASS
+Test 4: PASS
+Test 5: PASS
+Test 6: PASS
+Test 7: PASS
+Test 8: PASS
+Test 9: PASS
+Test 10: PASS
+Test 11: PASS
+Test 12: PASS
+Test 13: PASS
+Test 14: PASS
+Test 15: PASS
+
+Final Summary:
+--------------
+Total Questions: 15
+Passed: 15
+Failed: 0
+Reviewed Test Accuracy: 100.00%
+
+Required Passing Target: 11 out of 15
+Result: Required Passing Target Achieved.
+
+Conclusion:
+The Policy Q&A RAG system successfully passed all 15 manually reviewed test cases. It retrieved relevant policy information and correctly returned "I don't know" for unanswerable questions.

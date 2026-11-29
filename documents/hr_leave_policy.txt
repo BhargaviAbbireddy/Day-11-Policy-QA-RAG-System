@@ -1,0 +1,9 @@
+﻿Employee Leave Policy
+
+1. Employees receive 12 casual leave days per year.
+2. Employees receive 12 sick leave days per year.
+3. Employees must apply for planned leave at least 3 days in advance.
+4. Emergency sick leave must be reported to the manager as soon as possible.
+5. Unused casual leaves cannot be carried forward to the next year.
+6. Maternity leave is provided for 26 weeks to eligible employees.
+7. Leave approval is handled by the reporting manager.
